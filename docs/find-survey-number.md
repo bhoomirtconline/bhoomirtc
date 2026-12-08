@@ -1,6 +1,5 @@
 # Nobody Remembers the Number: Tracing a Survey Number Backwards
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![Nobody Remembers the Number: Tracing a Survey Number Backwards](row88-survey.jpg)
 
