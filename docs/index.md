@@ -1,6 +1,5 @@
 # One Record, Many Counters: Why Your RTC Follows You Everywhere
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![One Record, Many Counters: Why Your RTC Follows You Everywhere](row88-home.jpg)
 
