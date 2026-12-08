@@ -1,0 +1,41 @@
+name: Extract documentation ZIP
+
+"on":
+  workflow_dispatch:
+  push:
+    paths:
+      - "row88-rtd-docs.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract ZIP contents at repository root and commit
+        run: |
+          set -e
+          mkdir -p /tmp/docs-zip
+          unzip -o row88-rtd-docs.zip -d /tmp/docs-zip
+          SRC=/tmp/docs-zip
+          if [ ! -f "$SRC/mkdocs.yml" ]; then
+            FOUND=$(find /tmp/docs-zip -maxdepth 3 -name mkdocs.yml | head -n 1)
+            if [ -n "$FOUND" ]; then
+              SRC=$(dirname "$FOUND")
+            fi
+          fi
+          echo "Extracting from: $SRC"
+          ls -la "$SRC"
+          cp -a "$SRC"/. .
+          rm -f row88-rtd-docs.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update documentation: 7 pages"
+            git push
+          fi
