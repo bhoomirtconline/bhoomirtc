@@ -1,6 +1,5 @@
 # A-Khata, B-Khata and the Plot at the Edge of Town
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![A-Khata, B-Khata and the Plot at the Edge of Town](row88-bkhata.jpg)
 
