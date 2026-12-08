@@ -1,6 +1,5 @@
 # The Weeks After Registration: Following a Mutation to the End
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![The Weeks After Registration: Following a Mutation to the End](row88-mutation.jpg)
 
