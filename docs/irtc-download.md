@@ -1,6 +1,5 @@
 # The Printed Copy That Counts: Downloading an i-RTC
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![The Printed Copy That Counts: Downloading an i-RTC](row88-irtc.jpg)
 
