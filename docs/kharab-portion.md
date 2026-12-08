@@ -1,6 +1,5 @@
 # Why Part of Your Field Earns Nothing: The Kharab Column
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![Why Part of Your Field Earns Nothing: The Kharab Column](row88-kharab.jpg)
 
