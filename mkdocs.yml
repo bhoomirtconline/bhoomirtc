@@ -1,3 +1,11 @@
 site_name: Bhoomi RTC Online
+theme:
+  name: readthedocs
 nav:
   - Home: index.md
+  - Check RTC: check-rtc.md
+  - Mutation Status: mutation-status.md
+  - i-RTC Download: irtc-download.md
+  - Kharab Portion: kharab-portion.md
+  - Find Survey Number: find-survey-number.md
+  - B-Khata: b-khata.md
