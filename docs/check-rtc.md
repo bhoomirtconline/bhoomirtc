@@ -1,6 +1,5 @@
 # Opening Your RTC Without Visiting the Taluk Office
 
-![Karnataka Land Records emblem](site-logo-dp.png)
 
 ![Opening Your RTC Without Visiting the Taluk Office](row88-check-rtc.jpg)
 
